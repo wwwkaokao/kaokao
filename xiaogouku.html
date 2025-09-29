@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>向敖子大王发出的和好申请</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 20px 0;
+      background: none;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      min-height: 100vh;
+      box-sizing: border-box;
+      font-family: "Arial Rounded MT Bold", "Microsoft YaHei", sans-serif;
+    }
+    .video-container {
+      width: 90%;
+      max-width: 400px;
+      margin-bottom: 40px;
+      overflow: hidden;
+      border-radius: 12px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    }
+    video {
+      width: 100%;
+      controls: none;
+      -webkit-controls: none;
+      object-fit: cover;
+    }
+    .button-group {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+      width: 85%;
+    }
+    button {
+      padding: 14px 0 14px 45px;
+      font-size: 15px;
+      font-weight: 500;
+      color: #ff6b8b;
+      background: none;
+      border: 2px solid #ffccd5;
+      border-radius: 25px;
+      cursor: pointer;
+      transition: all 0.3s;
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' fill='%23ff6b8b' viewBox='0 0 16 16'%3E%3Cpath d='M8 11a3 3 0 1 0 0-6 3 3 0 0 0 0 6zm0 1a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm-5.78-5.897A.5.5 0 1 0 2.16 5.342l3.026 3.026a.5.5 0 0 0 .707 0l1.414-1.414a.5.5 0 0 0-1.414-1.414L4.5 7.207l-.646-.647z'/%3E%3C/svg%3E");
+      background-repeat: no-repeat;
+      background-position: 18px center;
+    }
+    button:hover {
+      border-color: #ff6b8b;
+      transform: translateY(-2px);
+      box-shadow: 0 3px 6px rgba(255,107,139,0.15);
+    }
+  </style>
+</head>
+<body>
+  <div class="video-container">
+    <!-- 仅保留autoplay/loop/playsinline，移除controls属性 -->
+    <video src="duibuqi.mp4" autoplay loop playsinline muted></video>
+    <!-- 新增muted属性：部分浏览器要求自动播放视频必须静音，否则无法自动播放 -->
+  </div>
+  <div class="button-group">
+    <button id="btn1">给小狗擦眼泪</button>
+    <button id="btn2">不理小狗</button>
+  </div>
+  <script>
+    const btn1 = document.getElementById('btn1');
+    const btn2 = document.getElementById('btn2');
+    btn1.addEventListener('click', () => {
+      window.location.href = 'xiaogoutiaowu.html';
+    });
+    btn2.addEventListener('click', () => {
+      window.location.href = 'bulixiaogou.html';
+    });
+  </script>
+</body>
+</html>
